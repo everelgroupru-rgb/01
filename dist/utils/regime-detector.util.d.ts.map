@@ -1,0 +1,1 @@
+{"version":3,"file":"regime-detector.util.d.ts","sourceRoot":"","sources":["../../src/utils/regime-detector.util.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,eAAe,EAAE,MAAM,gCAAgC,CAAC;AAEjE,MAAM,WAAW,MAAM;IACrB,MAAM,EAAE,OAAO,GAAG,OAAO,GAAG,YAAY,CAAC;IACzC,SAAS,EAAE,SAAS,GAAG,SAAS,GAAG,UAAU,CAAC;CAC/C;AAED,wBAAgB,YAAY,CAAC,UAAU,EAAE,eAAe,EAAE,UAAU,EAAE,MAAM,GAAG,MAAM,CAIpF"}
